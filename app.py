@@ -28,12 +28,9 @@ while option != 6:
         reader = csv.DictReader(f)
         inventory = list(reader)
     
-    try:
-        option = int(input("Select an option (1-7): "))
-    except ValueError:
-        print("Please enter a valid number.")
-        continue
-
+    
+    option = int(input("Select an option (1-7): "))
+    
     if option == 1:
         add(inventory)
     elif option == 2:
